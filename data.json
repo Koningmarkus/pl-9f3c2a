@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T08:25:55Z",
+  "updated": "2026-12-03T17:13:00",
   "timezone": "Europe/London",
   "leaveAllowance": 24,
   "pens": [
@@ -298,6 +298,13 @@
       "end": "2026-12-08",
       "label": "Stock",
       "cat": "stockport"
+    },
+    {
+      "id": "emhitdeliv1207",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "label": "HIT furniture delivery 12:00 to 2:00pm (Highsleeper, slats, Nordic desk)",
+      "cat": "green"
     },
     {
       "id": "emwoupgrv615w",
