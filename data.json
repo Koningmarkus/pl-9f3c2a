@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14T12:11:19Z",
+  "updated": "2026-12-14T22:45:17Z",
   "timezone": "Europe/London",
   "leaveAllowance": 24,
   "pens": [
@@ -286,13 +286,6 @@
       "cat": "amber"
     },
     {
-      "id": "emhitdeliv1207",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "label": "HIT furniture delivery 12:00 to 2:00pm (Highsleeper, slats, Nordic desk)",
-      "cat": "green"
-    },
-    {
       "id": "emzr46f0zxf75",
       "start": "2026-12-07",
       "end": "2026-12-07",
@@ -321,13 +314,6 @@
       "cat": "stockport"
     },
     {
-      "id": "emx7aim4imcsj",
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "label": "Mia Piano Concert - 6pm",
-      "cat": "leave"
-    },
-    {
       "id": "emwsgtu0tn21f",
       "start": "2026-12-16",
       "end": "2027-01-07",
@@ -340,13 +326,6 @@
       "end": "2026-12-18",
       "label": "TwG (PM)",
       "cat": "purple"
-    },
-    {
-      "id": "emxn8eurdltbz",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "label": "Philip rugby training, meet 08:50, 09:00-10:30, Sutton & Epsom RFC U10s - The Big Cats, Priest Hill, Epsom, bring gum shields, attending",
-      "cat": "out"
     },
     {
       "id": "emww6h2e94klx",
@@ -410,6 +389,13 @@
       "end": "2027-01-04",
       "label": "Mia INSET",
       "cat": "amber"
+    },
+    {
+      "id": "emxnv2495288q",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "label": "Stock+Stafford (Nathan Mo Markus)",
+      "cat": "stockport"
     },
     {
       "id": "emwsg69jxwp1l",
