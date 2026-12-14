@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T17:13:00",
+  "updated": "2026-12-14T12:11:19Z",
   "timezone": "Europe/London",
   "leaveAllowance": 24,
   "pens": [
@@ -286,6 +286,13 @@
       "cat": "amber"
     },
     {
+      "id": "emhitdeliv1207",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "label": "HIT furniture delivery 12:00 to 2:00pm (Highsleeper, slats, Nordic desk)",
+      "cat": "green"
+    },
+    {
       "id": "emzr46f0zxf75",
       "start": "2026-12-07",
       "end": "2026-12-07",
@@ -298,13 +305,6 @@
       "end": "2026-12-08",
       "label": "Stock",
       "cat": "stockport"
-    },
-    {
-      "id": "emhitdeliv1207",
-      "start": "2026-12-07",
-      "end": "2026-12-07",
-      "label": "HIT furniture delivery 12:00 to 2:00pm (Highsleeper, slats, Nordic desk)",
-      "cat": "green"
     },
     {
       "id": "emwoupgrv615w",
@@ -340,6 +340,13 @@
       "end": "2026-12-18",
       "label": "TwG (PM)",
       "cat": "purple"
+    },
+    {
+      "id": "emxn8eurdltbz",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "label": "Philip rugby training, meet 08:50, 09:00-10:30, Sutton & Epsom RFC U10s - The Big Cats, Priest Hill, Epsom, bring gum shields, attending",
+      "cat": "out"
     },
     {
       "id": "emww6h2e94klx",
