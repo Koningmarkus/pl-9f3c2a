@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14T22:45:17Z",
+  "updated": "2026-12-19T17:35:13Z",
   "timezone": "Europe/London",
   "leaveAllowance": 24,
   "pens": [
@@ -389,6 +389,13 @@
       "end": "2027-01-04",
       "label": "Mia INSET",
       "cat": "amber"
+    },
+    {
+      "id": "emxup6n1bxxyp",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "label": "PhilipMed14:40",
+      "cat": "green"
     },
     {
       "id": "emxnv2495288q",
