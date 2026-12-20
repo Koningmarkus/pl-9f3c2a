@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T17:35:13Z",
+  "updated": "2026-12-20T10:03:08Z",
   "timezone": "Europe/London",
   "leaveAllowance": 24,
   "pens": [
@@ -367,6 +367,13 @@
       "start": "2026-12-26",
       "end": "2027-01-02",
       "label": "France ski Thompsons",
+      "cat": "leave"
+    },
+    {
+      "id": "emxvoh3preadz",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "label": "LeShuttle out 10:20 Folkestone, Calais 11:55, check-in by 09:20, both cars",
       "cat": "leave"
     },
     {
