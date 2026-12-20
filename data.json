@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20T10:03:08Z",
+  "updated": "2026-12-20T10:05:26Z",
   "timezone": "Europe/London",
   "leaveAllowance": 24,
   "pens": [
@@ -389,6 +389,13 @@
       "end": "2027-01-03",
       "label": "SurreyCricket [1pm]",
       "cat": "out"
+    },
+    {
+      "id": "emxvok25txxxv",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "label": "LeShuttle home from Calais, Pulsar 17:50, GLE 18:20, check-in by 16:50 / 17:20",
+      "cat": "leave"
     },
     {
       "id": "emwsgbfu34oz9",
